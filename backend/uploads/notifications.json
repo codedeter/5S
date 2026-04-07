@@ -1,0 +1,1 @@
+[{"id":1,"userId":1,"title":"任务分配通知","message":"您被分配了新的点检任务，请及时完成","read":true,"createdAt":"2026-04-04T07:14:23.909Z"},{"id":2,"userId":1,"title":"任务审批通知","message":"您的任务已被审批通过","read":true,"createdAt":"2026-04-04T06:14:23.910Z"},{"id":3,"userId":2,"title":"上传提醒","message":"请记得完成今日的5s点检拍照上传","read":true,"createdAt":"2026-04-04T05:14:23.910Z"}]
